@@ -1,0 +1,15 @@
+#container li {
+  list-style-type: none;
+  border: 1px solid black;
+  border-radius: 30px;
+  padding: 15px;
+}
+
+#container ul {
+  display: flex;
+}
+
+#container {
+  display: flex;
+  justify-content: center;
+}

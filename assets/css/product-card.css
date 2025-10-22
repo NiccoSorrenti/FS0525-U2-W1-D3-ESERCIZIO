@@ -7,3 +7,28 @@
   border: 1px solid black;
   overflow: hidden;
 }
+
+#container2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5%;
+}
+
+#container3 {
+  text-align: center;
+  margin-bottom: 5%;
+}
+
+#container3 button {
+  background-color: #f3df85;
+  border-radius: 25px;
+  padding: 5%;
+  border: 1px solid #f3df85;
+  cursor: pointer;
+}
+
+#paragrafo {
+  font-weight: bold;
+  font-size: 20px;
+}
