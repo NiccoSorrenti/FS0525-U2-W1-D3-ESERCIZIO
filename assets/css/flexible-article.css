@@ -1,0 +1,24 @@
+.container {
+  background-color: #fbf7e3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #fbf7e3;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.box1 {
+  padding: 3%;
+}
+
+.box2 {
+  padding: 3%;
+}
+
+@media screen and (max-width: 500px) {
+  .container {
+    flex-direction: column-reverse; /* Inverte l’ordine: testo sopra, immagine sotto */
+    text-align: center; /* Opzionale: centra il testo su mobile */
+  }
+}
